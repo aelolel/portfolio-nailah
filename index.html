@@ -110,6 +110,39 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
 </header>
 
 <style>
+.toc{position:relative;overflow:hidden;padding:clamp(56px,7vw,100px) 0 clamp(40px,5vw,72px);background:radial-gradient(ellipse 45% 80% at 0% 30%,#7a8ef5,transparent 70%),linear-gradient(100deg,#d4dbfd,#eef1ff 45%,#f4f6ff)}
+.toc .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:24px;align-items:end}
+.toc .wv{width:100%;max-width:380px;margin-bottom:calc(-1 * clamp(40px,5vw,72px));animation:float 4.2s ease-in-out infinite}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.toc li{margin-left:calc(var(--i) * clamp(14px,3.2vw,44px))}
+.toc a{display:grid;grid-template-columns:3.4em minmax(0,1fr);align-items:center;text-decoration:none}
+.toc .n{font-size:clamp(24px,2.6vw,34px);-webkit-text-stroke:.12em #fff}
+.toc .bar{position:relative;height:clamp(58px,6vw,78px);width:88%;background-size:cover;background-position:center;transition:width .45s cubic-bezier(.2,.8,.2,1),box-shadow .3s,filter .3s;filter:saturate(.85)}
+.toc .bar .sel{position:absolute;left:-6px;top:50%;translate:0 -50%;rotate:-2deg;font-size:clamp(14px,1.5vw,18px);padding:10px 18px;background-color:rgba(255,255,255,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-color:var(--navy);white-space:nowrap;max-width:calc(100% + 10px);overflow:visible}
+.toc a:hover .bar,.toc a:focus-visible .bar{width:100%;filter:saturate(1.15) brightness(1.06);box-shadow:0 0 0 3px #fff,0 0 30px 4px rgba(47,69,224,.55)}
+.toc a:hover .sel,.toc a:focus-visible .sel{background-color:#fff;color:var(--royal)}
+.toc a:hover .n{color:var(--royal)}
+.toc a:focus-visible{outline:none}
+.toc h2{font-size:clamp(36px,5vw,64px);text-align:right;margin-top:clamp(36px,5vw,64px)}
+@media(max-width:760px){.toc .wrap{grid-template-columns:1fr}.toc .wv{display:none}.toc li{margin-left:calc(var(--i) * 8px)}.toc .bar .sel{white-space:normal;font-size:14px}.toc h2{text-align:left}}
+</style>
+<section class="toc" aria-labelledby="toc-h">
+  <div class="wrap">
+    <img class="wv" src="assets/memoji-wave.webp" alt="">
+    <div>
+      <ol>
+        <li style="--i:0"><a href="#featured"><span class="disp n">01</span><span class="bar" style="background-image:url(assets/toc-1.webp);background-position:center 80%"><span class="sel">Featured Project: Panon Book</span></span></a></li>
+        <li style="--i:1"><a href="#social"><span class="disp n">02</span><span class="bar" style="background-image:url(assets/toc-2.webp)"><span class="sel">Social Media Marketing Projects</span></span></a></li>
+        <li style="--i:2"><a href="#relations"><span class="disp n">03</span><span class="bar" style="background-image:url(assets/toc-3.webp)"><span class="sel">External Relations &amp; Partnership Projects</span></span></a></li>
+        <li style="--i:3"><a href="#events"><span class="disp n">04</span><span class="bar" style="background-image:url(assets/toc-4.webp)"><span class="sel">Event &amp; Community Engagement Projects</span></span></a></li>
+        <li style="--i:4"><a href="#awards"><span class="disp n">05</span><span class="bar" style="background-image:url(assets/toc-5.webp)"><span class="sel">Awards &amp; Achievements</span></span></a></li>
+      </ol>
+      <h2 class="disp" id="toc-h">Table of Content</h2>
+    </div>
+  </div>
+</section>
+
+<style>
 .band{padding:clamp(56px,7vw,100px) 0;background:linear-gradient(105deg,#f2f4ff 0%,#e6e9fe 55%,#c9d1f8 100%)}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,4vw,56px)}
 .me{position:relative;width:min(330px,100%);margin:0 auto}
