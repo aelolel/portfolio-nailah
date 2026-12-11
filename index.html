@@ -31,6 +31,27 @@ img{display:block;max-width:100%}
 .pill{display:inline-block;background:linear-gradient(180deg,#4257f0,#2c3fd8);color:#fff;border:2px solid var(--navy);border-radius:999px;padding:10px 26px;font:700 18px/1.2 Inter,sans-serif;box-shadow:0 5px 0 var(--navy);text-decoration:none}
 .card{background:var(--card);border:1px solid #fff;border-radius:14px;box-shadow:0 8px 24px rgba(47,69,224,.12)}
 .cursor{width:34px;height:34px;color:var(--royal);filter:drop-shadow(0 2px 0 var(--navy))}
+a{color:inherit}a:visited{color:inherit}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:6px -8px}}
+@keyframes sway{0%,100%{rotate:0deg}50%{rotate:-4deg}}
+.fl{animation:float 4.2s ease-in-out infinite}
+.dr{animation:drift 5s ease-in-out infinite}
+.shots img:nth-child(1){animation:float 5s ease-in-out infinite}
+.shots img:nth-child(2){animation:drift 5.6s ease-in-out -1.4s infinite}
+.shots img:nth-child(3){animation:float 4.6s ease-in-out -2.2s infinite}
+.shots img:nth-child(4){animation:drift 4.8s ease-in-out -.8s infinite}
+.chap .ico{animation:float 3.6s ease-in-out infinite}
+.chap .pol{animation:drift 5.4s ease-in-out -1s infinite}
+.chap .pol+.pol{animation-delay:-3s}
+.mem .ph{animation:float 4.4s ease-in-out infinite}
+.mem .sel{animation:drift 4s ease-in-out -1s infinite}
+.hero .tag2{animation:drift 4.6s ease-in-out -2s infinite}
+.me .hi{animation:float 3.4s ease-in-out infinite}
+.edu .logo2{animation:float 4s ease-in-out -1.5s infinite}
+.wave{animation:float 3.8s ease-in-out infinite;transform-origin:60% 90%}
+.tools img{animation:float 3.6s ease-in-out infinite}.tools img:nth-child(2){animation-delay:-.9s}.tools img:nth-child(3){animation-delay:-1.8s}.tools img:nth-child(4){animation-delay:-2.7s}
+.aw .sel{animation:float 4s ease-in-out infinite}.aw:nth-child(2) .sel{animation-delay:-1s}.aw:nth-child(3) .sel{animation-delay:-2s}.aw:nth-child(4) .sel{animation-delay:-3s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -98,7 +119,8 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
 .me .sel{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);font-size:16px}
 .nm{font:900 clamp(32px,3.6vw,46px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;text-align:center;color:var(--ink);-webkit-text-stroke:.12em #fff;paint-order:stroke fill;filter:drop-shadow(0 3px 2px rgba(16,24,107,.25));margin:-18px 0 0;position:relative}
 .contacts{display:grid;gap:12px;margin:28px auto 0;max-width:330px}
-.contacts a,.contacts div{display:flex;align-items:center;gap:14px;padding:12px 18px;min-height:52px;font-weight:500;font-size:16px;text-decoration:underline;text-underline-offset:3px;border-radius:10px}
+.contacts a{display:flex;align-items:center;gap:14px;padding:12px 18px;min-height:52px;font-weight:500;font-size:16px;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(16,24,107,.35);text-underline-offset:4px;border-radius:10px;transition:translate .2s}
+.contacts a:hover{translate:0 -2px;text-decoration-color:var(--royal)}
 .contacts svg{width:24px;height:24px;flex:none}
 .h3{font-size:clamp(26px,2.6vw,32px);margin:0 0 16px}
 .agrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px 32px}
@@ -334,7 +356,8 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
 .connect .sel::before,.connect .sel::after{display:none}
 .wave{width:100%;max-width:300px;justify-self:center}
 .cbtns{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
-.cbtns a{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:10px 18px;text-decoration:underline;text-underline-offset:3px;font-weight:500}
+.cbtns a{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:10px 18px;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(16,24,107,.35);text-underline-offset:4px;font-weight:500}
+.cbtns a:hover{text-decoration-color:var(--royal)}
 .cbtns svg{width:22px;height:22px}
 footer{background:#e9ecfe;border-top:1px solid var(--line);padding:22px 0;font-size:13px;color:var(--soft);text-align:center}
 @media(max-width:760px){.connect .wrap{grid-template-columns:1fr}.wave{max-width:200px}}
