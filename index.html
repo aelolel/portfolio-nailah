@@ -60,11 +60,18 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
 .links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .links a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-radius:10px;color:var(--soft)}
 .links a:hover,.links a:focus-visible{color:var(--ink);background:#fff;outline:none}
-@media(max-width:820px){.links{width:100%;margin:0 0 6px;order:3}}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+.burger .x{display:none}nav.open .burger .x{display:block}nav.open .burger .b{display:none}
+@media(max-width:820px){nav .wrap{flex-wrap:nowrap;position:relative}.burger{display:flex}
+.links{display:none;position:absolute;left:max(5vw,16px);right:max(5vw,16px);top:calc(100% + 8px);flex-direction:column;gap:2px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(16,24,107,.18);overflow:visible}
+nav.open .links{display:flex}
+.links a{padding:12px 14px;font-size:15px}}
 </style>
 <nav aria-label="Sections"><div class="wrap">
   <a class="logo" href="#top"><img src="assets/favicon-64.png" alt="">Nailah.</a>
-  <div class="links"><a href="#about">About</a><a href="#featured">Featured</a><a href="#social">Social media</a><a href="#relations">Partnerships</a><a href="#events">Events</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><svg class="b" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  <div class="links" id="navlinks"><a href="#about">About</a><a href="#featured">Featured</a><a href="#social">Social media</a><a href="#relations">Partnerships</a><a href="#events">Events</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <style>
@@ -111,8 +118,11 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
   <div class="agrid">
     <div class="txt">
       <h3 class="disp h3">About</h3>
+      <div class="sw" id="aboutSw">
       <p class="card">A Communication Science undergraduate student at Telkom University with a strong focus on Corporate <b>Communications</b>, social media strategy, and people-centered initiatives.</p>
       <p class="card">Passionate about turning data and digital trends into impactful storytelling, managing strategic partnerships, and fostering cross-cultural collaboration to <b>create meaningful professional exposure</b>.</p>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i></div>
     </div>
     <div>
       <h3 class="disp h3">Education</h3>
@@ -360,7 +370,9 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
 .aw .fr{position:relative;aspect-ratio:4/3;background:#eef1ff;border-radius:6px;margin-bottom:16px;overflow:hidden}
 .aw .fr img{position:absolute;inset:0;margin:auto;max-width:100%;max-height:100%;width:auto;height:auto}
 .aw h3{font:800 20px/1.2 Inter,sans-serif;color:var(--ink);-webkit-text-stroke:.1em #fff;paint-order:stroke fill;filter:drop-shadow(0 1px 1px rgba(16,24,107,.4));margin:0 0 10px;text-wrap:balance}
-.aw p{margin:0;font-size:14.5px;color:var(--soft)}
+.aw p{margin:0;font-size:14.5px;color:var(--soft);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.aw.more p{display:block;-webkit-line-clamp:unset}
+.aw .sm{margin-top:8px;border:0;background:none;color:var(--royal);font:600 13.5px Inter,sans-serif;cursor:pointer;padding:6px 8px;min-height:36px;text-decoration:underline;text-underline-offset:3px}
 .aw p b{color:var(--ink)}
 </style>
 <section class="band"><div class="wrap awards">
@@ -399,6 +411,8 @@ footer{background:#e9ecfe;border-top:1px solid var(--line);padding:22px 0;font-s
 </section>
 <style>
 .sh{display:none}
+.dots{display:none}
+@media(max-width:600px){.dots{display:flex}}
 @media(max-width:600px){
 .lg{display:none}.sh{display:inline}
 .intro>.wrap{grid-template-columns:36% minmax(0,1fr);grid-template-areas:"photo head" "name name" "links links" "body body";gap:14px 12px;padding-block:26px 40px}
@@ -421,7 +435,13 @@ footer{background:#e9ecfe;border-top:1px solid var(--line);padding:22px 0;font-s
 .body{grid-area:body;padding-top:14px;border-top:2px dashed rgba(47,69,224,.25)}
 .agrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 12px}
 .h3{font-size:19px;margin-bottom:8px}
-.txt p{font-size:12.5px;line-height:1.5;padding:10px 12px;margin-bottom:8px;text-align:left}
+.agrid{grid-template-columns:minmax(0,1fr)!important;gap:18px}
+.txt{position:relative}
+.txt .sw{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1 * max(5vw,16px));padding:0 max(5vw,16px) 6px;scroll-padding:0 max(5vw,16px)}
+.txt .sw::-webkit-scrollbar{display:none}
+.txt p{flex:0 0 86%;scroll-snap-align:start;font-size:13px;line-height:1.5;padding:12px 14px;margin:0;text-align:left}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#c3cbf7}.dots i.on{background:var(--royal);width:18px;border-radius:4px}
 .edu{padding:14px 12px;min-height:0;font-size:12.5px;line-height:1.45}
 .edu .logo2{width:52px;padding:4px;right:-6px;top:-18px}
 .edu b{font-size:15px;padding-right:34px}
@@ -462,19 +482,33 @@ footer{background:#e9ecfe;border-top:1px solid var(--line);padding:22px 0;font-s
 .aw .sel{font-size:10.5px;padding:3px 8px;max-width:92%;overflow:hidden;text-overflow:ellipsis}
 .aw .fr{margin-bottom:10px}
 .aw h3{font-size:14px;margin-bottom:6px}
-.aw p{font-size:12px;line-height:1.45}
+.aw p{font-size:12px;line-height:1.45;-webkit-line-clamp:4}
+.aw .sm{font-size:12px}
 .connect{padding-top:48px}
 .connect .disp{font-size:56px}
 .connect .sel{font-size:12px;margin-left:0}
 .cbtns{gap:10px;display:grid;grid-template-columns:1fr 1fr;justify-content:stretch}.cbtns a{font-size:14px;min-height:46px;padding:8px 12px;justify-content:center}
 footer{font-size:12px;padding:16px 12px}
-nav .wrap{min-height:52px}.links a{font-size:13px;padding:8px 9px}
+nav .wrap{min-height:56px}
 }
 </style>
 <footer>© 2026 Siti Nailah Afiani Suyuthi · Marketing Communication &amp; Corporate Communications</footer>
 
 <script>
 {
+const nav=document.querySelector('nav'),bg=nav.querySelector('.burger');
+bg.addEventListener('click',()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu')});
+for(const a of nav.querySelectorAll('.links a'))a.addEventListener('click',()=>{nav.classList.remove('open');bg.setAttribute('aria-expanded','false')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')nav.classList.remove('open')});
+const sw=document.getElementById('aboutSw'),ds=document.querySelectorAll('.dots i');
+sw.addEventListener('scroll',()=>{const k=sw.scrollLeft>sw.scrollWidth/4?1:0;ds.forEach((d,i)=>d.classList.toggle('on',i===k))},{passive:true});
+const setupMore=()=>{for(const c of document.querySelectorAll('.aw')){const p=c.querySelector('p');let b=c.querySelector('.sm');
+  if(c.classList.contains('more'))continue;
+  const over=p.scrollHeight>p.clientHeight+2;
+  if(over&&!b){b=document.createElement('button');b.type='button';b.className='sm';b.textContent='Show more';b.setAttribute('aria-expanded','false');
+    b.addEventListener('click',()=>{const m=c.classList.toggle('more');b.textContent=m?'Show less':'Show more';b.setAttribute('aria-expanded',m)});p.after(b)}
+  else if(!over&&b)b.remove()}};
+setupMore();addEventListener('resize',setupMore);document.fonts&&document.fonts.ready.then(setupMore);
 for(const im of document.querySelectorAll('.shots img:not(.mock)')){
   const fit=()=>{if(im.naturalHeight>im.naturalWidth*1.1)im.classList.add('tall')};
   im.complete?fit():im.addEventListener('load',fit);
