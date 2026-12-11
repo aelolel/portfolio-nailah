@@ -7,12 +7,12 @@
 <meta name="claude:search" content="A one-page personal portfolio website for a marketing and corporate communications student. Visitors scroll through an about section, a featured social-impact project, social media marketing work, partnership and event projects, awards, and contact links. It looks like a bold periwinkle-and-navy creative portfolio deck with chunky outlined headlines and design-tool selection labels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: confident, friendly, student-pro — a creative marketing portfolio, not a CV.
    IDEA: her own PDF deck as a website — design-tool canvas with selection boxes and a pointer cursor.
    PICTURE: giant outlined "Creative Portfolio '26" title with avatar card and floating Figma-style labels.
-   COLOUR and TYPE: periwinkle light fields, deep navy ink, royal-blue accent; Archivo expanded black + Plus Jakarta Sans.
+   COLOUR and TYPE: periwinkle light fields, deep navy ink, royal-blue accent; Archivo expanded black + Onest.
    LAYOUT: alternating light project bands and deep navy chapter dividers; stats in big figures; cards for awards. */
 :root{color-scheme:light dark;
 --bg:light-dark(#eef0ff,#0a0e30);--bg2:light-dark(#dde2ff,#121852);--ink:light-dark(#141a5c,#e9ebff);--soft:light-dark(#4b5185,#b4b9e8);
@@ -21,7 +21,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
 .disp{font-family:Archivo,Impact,sans-serif;font-stretch:125%;font-weight:900;color:var(--dfill);line-height:1.02;letter-spacing:-.01em;-webkit-text-stroke:.12em var(--dstroke);paint-order:stroke fill;filter:drop-shadow(0 .06em 0 var(--blue));text-wrap:balance;margin:0}
@@ -61,7 +61,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
 .avatar .sel{position:absolute;left:-14px;bottom:18px;transform:rotate(-3deg)}
 .htitle{font-size:clamp(52px,9.5vw,128px)}
 .htitle em{font-style:normal;display:block;padding-left:.5em}
-.yr{font-size:.42em;vertical-align:.95em;color:var(--blue);-webkit-text-stroke:.1em var(--dstroke)}
+.yr{font-size:.42em;vertical-align:.95em;line-height:0;color:var(--blue);-webkit-text-stroke:.1em var(--dstroke)}
 .hmeta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
 .hmeta .cursor{animation:bob 3s ease-in-out infinite}
 @keyframes bob{50%{transform:translate(6px,-6px)}}
@@ -76,7 +76,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
       <span class="sel">Marketing Communication</span>
     </div>
     <div>
-      <h1 class="disp htitle">Creative <em>Portfolio<span class="yr">’26</span></em></h1>
+      <h1 class="disp htitle">Creative <em>Portfolio<sup class="yr">’26</sup></em></h1>
       <div class="hmeta">
         <span class="pill">Siti Nailah Afiani Suyuthi</span>
         <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 2l18 8-7.5 2.5L11 20z"/></svg>
@@ -145,7 +145,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
 .chap .disp{--dfill:#eef0ff;--dstroke:#0f1550;--blue:#3346e6;font-size:clamp(38px,7vw,92px)}
 .chap .sub{margin:18px auto 0;max-width:640px;color:#b9bff0;font-size:17px}
 .chap .sel{--ink:#e9ebff;--card:rgba(255,255,255,.08);--blue:#7584ff;margin-bottom:18px}
-.copy{margin-left:auto;font:600 13px "Plus Jakarta Sans",sans-serif;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:8px 12px;min-height:36px;cursor:pointer}
+.copy{margin-left:auto;font:600 13px Onest,sans-serif;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:8px 12px;min-height:36px;cursor:pointer}
 .copy:focus-visible,.sel:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 </style>
 
