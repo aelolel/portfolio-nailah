@@ -44,12 +44,9 @@ a{color:inherit}a:visited{color:inherit}
 .chap .ico{animation:float 3.6s ease-in-out infinite}
 .chap .pol{animation:drift 5.4s ease-in-out -1s infinite}
 .chap .pol+.pol{animation-delay:-3s}
-.mem .ph{animation:float 4.4s ease-in-out infinite}
-.mem .sel{animation:drift 4s ease-in-out -1s infinite}
 .me .hi{animation:float 3.4s ease-in-out infinite}
 .edu .logo2{animation:float 4s ease-in-out -1.5s infinite}
 .wave{animation:float 3.8s ease-in-out infinite;transform-origin:60% 90%}
-.tools img{animation:float 3.6s ease-in-out infinite}.tools img:nth-child(2){animation-delay:-.9s}.tools img:nth-child(3){animation-delay:-1.8s}.tools img:nth-child(4){animation-delay:-2.7s}
 .aw .sel{animation:float 4s ease-in-out infinite}.aw:nth-child(2) .sel{animation-delay:-1s}.aw:nth-child(3) .sel{animation-delay:-2s}.aw:nth-child(4) .sel{animation-delay:-3s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -59,7 +56,7 @@ a{color:inherit}a:visited{color:inherit}
 <style>
 nav{position:sticky;top:0;z-index:30;background:rgba(238,241,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:8px;font:900 18px Archivo,sans-serif;font-stretch:125%;text-decoration:none}
+.logo{display:flex;align-items:center;gap:8px;font:800 19px "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;text-decoration:none}
 .logo img{width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid var(--royal)}
 .links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .links a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-radius:10px;color:var(--soft)}
@@ -75,36 +72,26 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wra
 .intro{position:relative;overflow:clip;background:radial-gradient(ellipse 40% 34% at 52% 0%,#6f84f4 0%,rgba(111,132,244,.5) 40%,transparent 72%),radial-gradient(ellipse 36% 40% at 0% 30%,#a8b5fa,transparent 70%),radial-gradient(ellipse 40% 40% at 100% 85%,#c4ccf8,transparent 70%),linear-gradient(105deg,#eef1ff 0%,#e1e5fe 50%,#d2d9fa 100%)}
 .intro>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);grid-template-areas:"side head" "side body";gap:clamp(20px,3vw,40px) clamp(28px,4vw,64px);padding-block:clamp(40px,6vw,80px) clamp(56px,7vw,100px)}
 .side{grid-area:side;align-self:start;position:sticky;top:84px}
-.head{grid-area:head;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(14px,2.4vw,32px);padding-bottom:clamp(8px,2vw,24px);border-bottom:2px dashed rgba(47,69,224,.25)}
+.head{grid-area:head;display:block;gap:clamp(14px,2.4vw,32px);padding-bottom:clamp(8px,2vw,24px);border-bottom:2px dashed rgba(47,69,224,.25)}
 .body{grid-area:body}
-.mem{position:relative;width:clamp(130px,13vw,190px)}
-.mem .ph{background:#f4f7ff;padding:10px 10px 0;transform:rotate(-5deg);box-shadow:-8px 6px 0 #fff,0 16px 34px rgba(16,24,107,.25)}
-.mem .ph img{width:100%;height:auto}
-.mem .sel{position:absolute;left:-22px;bottom:-16px;transform:rotate(2deg);font-size:13px;padding:6px 10px;white-space:nowrap}
 .ttl h1{position:relative;display:inline-block;margin:0;padding-right:.95em}
 .t1{font-size:clamp(48px,6.6vw,104px);color:#2638cf}
 .t2{font-size:clamp(48px,6.6vw,104px);margin-left:-.16em;margin-top:-.08em}
 .yr{position:absolute;right:0;top:36%;transform:rotate(-4deg);font-size:clamp(28px,3.6vw,56px);color:#fff;-webkit-text-stroke:.09em var(--royal);filter:drop-shadow(0 .05em 0 var(--royal))}
 .hmeta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:20px}
 .hmeta .pill{transform:rotate(1.5deg)}
-.hmeta .cursor{animation:bob 3s ease-in-out infinite}
+.hmeta .sel{font-size:15px;padding:7px 14px}
 @keyframes bob{50%{transform:translate(6px,-7px)}}
-.hmeta .tag2{transform:rotate(-3deg);font-size:15px;padding:7px 14px;animation:drift 4.6s ease-in-out -2s infinite}
 @media(max-width:900px){.intro>.wrap{grid-template-columns:1fr;grid-template-areas:"head" "side" "body"}.side{position:static}}
-@media(max-width:560px){.head{grid-template-columns:1fr;justify-items:start}.mem{width:150px;margin:0 0 18px 14px}}
 </style>
 <section class="intro" id="top"><div class="wrap">
   <div class="head">
-    <div class="mem">
-      <div class="ph"><img src="assets/memoji.webp" alt="Memoji of Nailah"></div>
-      <span class="sel">Marketing Communication</span>
-    </div>
     <div class="ttl">
       <h1><span class="disp t1" style="display:block">Creative</span><span class="disp t2" style="display:block">Portfolio</span><span class="disp yr" aria-hidden="true">’26</span></h1>
       <div class="hmeta">
-        <span class="pill">Siti Nailah Afiani S.</span>
+        <span class="sel">Marketing Communication</span>
+        <span class="sel">Corporate Communications</span>
         <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="#0d1450" stroke-width="1" stroke-linejoin="round" d="M4 3l17 7.5-7 2.2L11.5 20z"/></svg>
-        <span class="sel tag2">Corporate Communications</span>
       </div>
     </div>
   </div>
