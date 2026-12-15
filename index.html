@@ -304,11 +304,13 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
 .vid{display:block;text-decoration:none;color:var(--ink);transition:translate .25s}
 .vid:hover{translate:0 -6px}
 .vid .th{position:relative;display:grid;place-items:center;aspect-ratio:9/16;border:6px solid #fff;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 30% 20%,#8b9cf7,transparent 60%),linear-gradient(160deg,#4257f0,#1c2a9c);box-shadow:0 14px 30px rgba(16,24,107,.25)}
-.vid .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid .th img{position:absolute;inset:0;width:100%;height:100%}
+.vid .th::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(16,24,107,.35))}
+.vid .th svg{opacity:.92}
 .vid .th svg{position:relative;z-index:1;width:56px;height:56px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3));transition:scale .2s}
 .vid:hover .th svg{scale:1.12}
 .vid:nth-child(odd) .th{rotate:-2deg}.vid:nth-child(even) .th{rotate:2deg}
-.vl{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px;font-size:14px}
+.vl{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:14px;line-height:1.3}
 .vl small{color:var(--royal);font-weight:600;font-size:13px}
 @media(max-width:760px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.oncam .head2{margin-bottom:18px}.vid .th{border-width:4px}.vid .th svg{width:42px;height:42px}.vl{font-size:12.5px;flex-direction:column;gap:0}.vl small{font-size:11.5px}}
@@ -318,10 +320,10 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
     <div>
       <span class="sel">@fks.telkomuniversity · TikTok</span>
       <h3 class="disp ptitle">On-Camera Experience</h3>
-      <p class="role" style="margin:0">Talent for Faculty of Communication &amp; Social Science, Telkom University</p>
+      <p class="role" style="margin:0">On-camera host, interviewer &amp; talent for the Faculty of Communication &amp; Social Science, Telkom University</p>
     </div>
   </div>
-  <div class="vids"><a class="vid" href="https://vt.tiktok.com/ZSGAnMYeP/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-1.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 1</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnRxXA/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-2.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 2</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnfWaq/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-3.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 3</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnqRuu/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-4.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 4</b><small>Watch on TikTok ↗</small></span></a></div>
+  <div class="vids"><a class="vid" href="https://vt.tiktok.com/ZSGAnMYeP/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-1.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Public Speaking Workshop</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnfWaq/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-2.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Portable Fan Showcase</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnRxXA/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-3.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Campus Interview: Class of 2025</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnqRuu/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-4.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Interview at the Academic Service Center</b><small>Watch on TikTok ↗</small></span></a></div>
 </div></section>
 
 <section class="chap" id="relations" style="background-image:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(74,96,238,.55),transparent 75%),linear-gradient(135deg,rgba(28,42,156,.9),rgba(45,66,212,.8) 50%,rgba(28,42,156,.9)),url(assets/toc-3.webp);background-position:center,center,center">
@@ -393,6 +395,12 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
 <style>
 .awards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
 @media(max-width:900px) and (min-width:601px){.awards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fr.bn{background:radial-gradient(circle at 50% 30%,#fff,#e3e8ff 70%);border:2px dashed #b9c3f7}
+.bdg{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:4px;text-align:center;padding:10px}
+.bdg svg{width:46px;height:46px;margin-bottom:4px;filter:drop-shadow(0 4px 8px rgba(47,69,224,.3))}
+.bdg b{font:900 20px/1.1 Archivo,sans-serif;font-stretch:115%;color:var(--ink)}
+.bdg span{font-size:13px;font-weight:600;color:var(--ink)}
+.bdg em{margin-top:6px;font-style:normal;font-size:11.5px;font-weight:600;color:var(--royal);background:#fff;border:1px solid #c9d0f7;border-radius:999px;padding:3px 10px}
 .aw .ph2{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:6px;color:var(--soft);font-size:13px;font-weight:600}.aw .ph2 svg{width:34px;height:34px;opacity:.5}
 .aw{position:relative;padding:34px 18px 22px;text-align:center}
 .aw .sel{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px}
@@ -416,7 +424,7 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
   <article class="card aw"><span class="sel">CoE DICTUM</span><div class="fr sl"><div class="trk"><div class="sld"><img src="assets/aw-paper-photo.webp" alt="Nailah holding the Best Paper award"></div><div class="sld"><img src="assets/aw-paper-cert.webp" alt="Certificate from CoE DICTUM, Conference of Digital Media, Culture, and Humanities 2026"></div></div><div class="dt" aria-hidden="true"><i class="on"></i><i></i></div></div><h3>Best Paper Award DICTUM Conference 2026</h3><p>Awarded <b>Best Paper</b> as an author at the Conference of Digital Media, Culture, and Humanities 2026: <i>Masa Depan Studi Media Digital, Budaya, dan Humaniora</i>, organized by <b>CoE DICTUM</b> (Center of Excellence Digital Media, Culture &amp; Humanities), Telkom University, on 11 June 2026.</p></article>
   <article class="card aw"><span class="sel">Telkom University</span><div class="fr"><img src="assets/aw-bmc.webp" alt="National finalist certificate, Muslimpreneur BMC Competition"></div><h3>National Finalist Muslimpreneur BMC Competition</h3><p>Selected as a national finalist for demonstrating strong <b>business</b> acumen, critical thinking, and <b>strategic</b> marketing framework design.</p></article>
   <article class="card aw"><span class="sel">ECCT</span><div class="fr"><img src="assets/aw-ecct.webp" alt="ECCT certificate"></div><h3>English Communicative Competence Test</h3><p>Achieved an outstanding professional proficiency score of <b>3.75 / 4.00</b>, validating advanced professional communication and language capabilities.</p></article>
-  <article class="card aw"><span class="sel">BNSP</span><div class="fr"><span class="ph2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5h16v14H4zm2 2v8.6l3.5-3.6 2.5 2.5 3.5-4 2.5 2.9V7zm3 1.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/></svg>Photo coming soon</span></div><h3>Digital Marketing Certification</h3><p>Certified in <b>Digital Marketing</b> by BNSP (Badan Nasional Sertifikasi Profesi), Indonesia’s National Professional Certification Agency.</p></article>
+  <article class="card aw"><span class="sel">BNSP</span><div class="fr bn"><div class="bdg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f45e0"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Competent</b><span>Spesialis Pemasaran Digital</span><em>Certificate in issuance</em></div></div><h3>Digital Marketing Specialist (BNSP)</h3><p>Assessed and declared <b>Competent</b> as a <b>Spesialis Pemasaran Digital</b> (Digital Marketing Specialist) by LSP Sinergi Kewirausahaan Indonesia, a BNSP-licensed certification body. Official certificate is being issued.</p></article>
 </div></section>
 
 <style>
@@ -520,6 +528,7 @@ footer{background:#e9ecfe;border-top:1px solid var(--line);padding:22px 0;font-s
 .aw .fr{margin-bottom:10px}
 .aw h3{font-size:14px;margin-bottom:6px}
 .aw p{font-size:12px;line-height:1.45;-webkit-line-clamp:4}
+.bdg{gap:3px;padding:6px}.bdg svg{width:28px;height:28px;margin:0}.bdg b{font-size:14px}.bdg span{display:none}.bdg em{margin-top:3px;font-size:9.5px;padding:2px 7px;white-space:nowrap}
 .aw .sm{font-size:12px}
 .connect{padding-top:48px}
 .connect .disp{font-size:56px}
