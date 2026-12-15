@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <title>Siti Nailah Afiani Suyuthi — Portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio website for a marketing and corporate communications student, with a memoji character, real project photos and a periwinkle-blue look. Visitors scroll through an about section, a featured social-impact project, social media marketing work, partnership and event projects, awards and contact links. It looks like a bright creative portfolio deck with chunky outlined navy headlines and design-tool selection labels.">
+<meta name="claude:search" content="A one-page personal portfolio website for a marketing communication and social media strategy student, with a memoji character, real project photos and a periwinkle-blue look. Visitors scroll through an about section, a featured social-impact project, social media marketing work, partnership and event projects, awards and contact links. It looks like a bright creative portfolio deck with chunky outlined navy headlines and design-tool selection labels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800;900&display=swap" rel="stylesheet">
@@ -71,7 +71,7 @@ nav.open .links{display:flex}
 <nav aria-label="Sections"><div class="wrap">
   <a class="logo" href="#top"><img src="assets/favicon-64.png" alt="">Nailah.</a>
   <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><svg class="b" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-  <div class="links" id="navlinks"><a href="#about">About</a><a href="#featured">Featured</a><a href="#social">Social media</a><a href="#relations">Partnerships</a><a href="#events">Events</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div>
+  <div class="links" id="navlinks"><a href="#about">About</a><a href="#featured">Featured</a><a href="#social">Social media</a><a href="#oncamera">On-camera</a><a href="#relations">Partnerships</a><a href="#events">Events</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <style>
@@ -97,7 +97,7 @@ nav.open .links{display:flex}
       <h1><span class="disp t1" style="display:block">Creative</span><span class="disp t2" style="display:block">Portfolio</span><span class="disp yr" aria-hidden="true">’26</span></h1>
       <div class="hmeta">
         <span class="sel">Marketing Communication</span>
-        <span class="sel">Corporate Communications</span>
+        <span class="sel">Social Media Strategy</span>
         <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="#0d1450" stroke-width="1" stroke-linejoin="round" d="M4 3l17 7.5-7 2.2L11.5 20z"/></svg>
       </div>
     </div>
@@ -119,7 +119,7 @@ nav.open .links{display:flex}
     <div class="txt">
       <h3 class="disp h3">About</h3>
       <div class="sw" id="aboutSw">
-      <p class="card">A Communication Science undergraduate student at Telkom University with a strong focus on Corporate <b>Communications</b>, social media strategy, and people-centered initiatives.</p>
+      <p class="card">A Communication Science undergraduate student at Telkom University with a strong focus on <b>Marketing Communication</b>, <b>social media strategy</b>, and people-centered initiatives.</p>
       <p class="card">Passionate about turning data and digital trends into impactful storytelling, managing strategic partnerships, and fostering cross-cultural collaboration to <b>create meaningful professional exposure</b>.</p>
       </div>
       <div class="dots" aria-hidden="true"><i class="on"></i><i></i></div>
@@ -129,7 +129,7 @@ nav.open .links{display:flex}
       <div class="card edu">
         <img class="logo2" src="assets/telkom.webp" alt="Telkom University logo">
         <b>Telkom University</b><i>Bandung, Indonesia</i>
-        <div class="gpa">3.78 / 4.00</div>
+        <div class="gpa">3.8 / 4.00</div>
         Bachelor of Communication Science<br><span style="color:var(--soft);font-size:15px">(Expected Aug 2027)</span>
       </div>
     </div>
@@ -139,7 +139,7 @@ nav.open .links{display:flex}
     </div>
     <div class="span2">
       <h3 class="disp h3">Tools</h3>
-      <div class="tools"><img src="assets/tool-canva.webp" alt="Canva"><img class="g" src="assets/tool-google.webp" alt="Google Workspace: Gmail, Calendar, Drive, Docs, Meet"><img src="assets/tool-office.webp" alt="Microsoft Office"><img src="assets/tool-zoom.webp" alt="Zoom"></div>
+      <div class="tools"><img src="assets/tool-canva.webp" alt="Canva"><img class="g" src="assets/tool-google.webp" alt="Google Workspace: Gmail, Calendar, Drive, Docs, Meet"><img src="assets/tool-office.webp" alt="Microsoft Office"><img src="assets/tool-zoom.webp" alt="Zoom"><span class="cc" role="img" aria-label="CapCut">CapCut</span></div>
     </div>
 </div>
   </div>
@@ -206,6 +206,7 @@ nav.open .links{display:flex}
 .tools{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(18px,3vw,44px)}
 .tools img{height:56px;width:auto}
 .tools img.g{height:46px}
+.tools .cc{display:inline-flex;align-items:center;height:48px;padding:0 16px;border-radius:12px;background:#111;color:#fff;font:800 19px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
 @media(max-width:900px){.about,.agrid{grid-template-columns:1fr}.edu .logo2{width:96px}}
 @media(max-width:600px){.txt p{text-align:left}.me{width:min(280px,82%)}.me .hi{left:-4%;top:-6%;font-size:58px}}
 </style>
@@ -297,6 +298,32 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
   <div class="shots"><img src="assets/redial-2.webp" alt="REDIAL 3.0 committee"><img src="assets/redial-1.webp" alt="REDIAL 3.0 group photo"><img class="mock" src="assets/mock-laptop.webp" alt="REDIAL 3.0 content on a laptop" style="left:6%;bottom:-2%;width:62%"></div>
 </div></section>
 
+<style>
+.oncam .head2{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:28px}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.vid{display:block;text-decoration:none;color:var(--ink);transition:translate .25s}
+.vid:hover{translate:0 -6px}
+.vid .th{position:relative;display:grid;place-items:center;aspect-ratio:9/16;border:6px solid #fff;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 30% 20%,#8b9cf7,transparent 60%),linear-gradient(160deg,#4257f0,#1c2a9c);box-shadow:0 14px 30px rgba(16,24,107,.25)}
+.vid .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid .th svg{position:relative;z-index:1;width:56px;height:56px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3));transition:scale .2s}
+.vid:hover .th svg{scale:1.12}
+.vid:nth-child(odd) .th{rotate:-2deg}.vid:nth-child(even) .th{rotate:2deg}
+.vl{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px;font-size:14px}
+.vl small{color:var(--royal);font-weight:600;font-size:13px}
+@media(max-width:760px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.oncam .head2{margin-bottom:18px}.vid .th{border-width:4px}.vid .th svg{width:42px;height:42px}.vl{font-size:12.5px;flex-direction:column;gap:0}.vl small{font-size:11.5px}}
+</style>
+<section class="band oncam" id="oncamera"><div class="wrap">
+  <div class="head2">
+    <div>
+      <span class="sel">@fks.telkomuniversity · TikTok</span>
+      <h3 class="disp ptitle">On-Camera Experience</h3>
+      <p class="role" style="margin:0">Talent for Faculty of Communication &amp; Social Science, Telkom University</p>
+    </div>
+  </div>
+  <div class="vids"><a class="vid" href="https://vt.tiktok.com/ZSGAnMYeP/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-1.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 1</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnRxXA/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-2.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 2</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnfWaq/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-3.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 3</b><small>Watch on TikTok ↗</small></span></a><a class="vid" href="https://vt.tiktok.com/ZSGAnqRuu/" target="_blank" rel="noopener"><span class="th" data-src="assets/oncam-4.webp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.92)"/><path d="M10 8l6 4-6 4z" fill="#2f45e0"/></svg></span><span class="vl"><b>Video 4</b><small>Watch on TikTok ↗</small></span></a></div>
+</div></section>
+
 <section class="chap" id="relations" style="background-image:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(74,96,238,.55),transparent 75%),linear-gradient(135deg,rgba(28,42,156,.9),rgba(45,66,212,.8) 50%,rgba(28,42,156,.9)),url(assets/toc-3.webp);background-position:center,center,center">
   <img class="pol" src="assets/green-2.webp" alt="" style="left:4%;bottom:-8%;transform:rotate(-7deg)">
   <img class="pol" src="assets/icx-1.webp" alt="" style="right:5%;top:-6%;transform:rotate(9deg)">
@@ -364,7 +391,9 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
 </section>
 
 <style>
-.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px 20px}
+.awards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
+@media(max-width:900px) and (min-width:601px){.awards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.aw .ph2{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:6px;color:var(--soft);font-size:13px;font-weight:600}.aw .ph2 svg{width:34px;height:34px;opacity:.5}
 .aw{position:relative;padding:34px 18px 22px;text-align:center}
 .aw .sel{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px}
 .aw .fr{position:relative;aspect-ratio:4/3;background:#eef1ff;border-radius:6px;margin-bottom:16px;overflow:hidden}
@@ -386,7 +415,8 @@ a:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
   <article class="card aw"><span class="sel">AIESEC in Bandung</span><div class="fr"><img src="assets/aw-mb.webp" alt="Management Board of the Month feature"></div><h3>Best Management Board AIESEC in Bandung</h3><p>Awarded for exceptional <b>leadership</b> performance and operational <b>execution</b>, achieving a combined potential and performance score above 10.</p></article>
   <article class="card aw"><span class="sel">CoE DICTUM</span><div class="fr sl"><div class="trk"><div class="sld"><img src="assets/aw-paper-photo.webp" alt="Nailah holding the Best Paper award"></div><div class="sld"><img src="assets/aw-paper-cert.webp" alt="Certificate from CoE DICTUM, Conference of Digital Media, Culture, and Humanities 2026"></div></div><div class="dt" aria-hidden="true"><i class="on"></i><i></i></div></div><h3>Best Paper Award DICTUM Conference 2026</h3><p>Awarded <b>Best Paper</b> as an author at the Conference of Digital Media, Culture, and Humanities 2026: <i>Masa Depan Studi Media Digital, Budaya, dan Humaniora</i>, organized by <b>CoE DICTUM</b> (Center of Excellence Digital Media, Culture &amp; Humanities), Telkom University, on 11 June 2026.</p></article>
   <article class="card aw"><span class="sel">Telkom University</span><div class="fr"><img src="assets/aw-bmc.webp" alt="National finalist certificate, Muslimpreneur BMC Competition"></div><h3>National Finalist Muslimpreneur BMC Competition</h3><p>Selected as a national finalist for demonstrating strong <b>business</b> acumen, critical thinking, and <b>strategic</b> marketing framework design.</p></article>
-  <article class="card aw"><span class="sel">ECCT</span><div class="fr"><img src="assets/aw-ecct.webp" alt="ECCT certificate"></div><h3>English Communicative Competence Test</h3><p>Achieved an outstanding professional proficiency score of <b>3.75 / 4.00</b>, validating advanced corporate communication and language capabilities.</p></article>
+  <article class="card aw"><span class="sel">ECCT</span><div class="fr"><img src="assets/aw-ecct.webp" alt="ECCT certificate"></div><h3>English Communicative Competence Test</h3><p>Achieved an outstanding professional proficiency score of <b>3.75 / 4.00</b>, validating advanced professional communication and language capabilities.</p></article>
+  <article class="card aw"><span class="sel">BNSP</span><div class="fr"><span class="ph2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5h16v14H4zm2 2v8.6l3.5-3.6 2.5 2.5 3.5-4 2.5 2.9V7zm3 1.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/></svg>Photo coming soon</span></div><h3>Digital Marketing Certification</h3><p>Certified in <b>Digital Marketing</b> by BNSP (Badan Nasional Sertifikasi Profesi), Indonesia’s National Professional Certification Agency.</p></article>
 </div></section>
 
 <style>
@@ -409,7 +439,7 @@ footer{background:#e9ecfe;border-top:1px solid var(--line);padding:22px 0;font-s
   <img class="ghost" src="assets/nailah.webp" alt="">
   <img class="wave" src="assets/memoji-wave.webp" alt="Memoji of Nailah waving">
   <div class="wrap">
-    <div><h2 class="disp">Let’s<br>Connect!</h2><span class="sel">Available for corporate communication, social media strategy and collaborative growth</span></div>
+    <div><h2 class="disp">Let’s<br>Connect!</h2><span class="sel">Available for marketing communication, social media strategy and collaborative growth</span></div>
     <div class="cbtns">
       <a class="card" href="https://www.linkedin.com/in/nailahafiani" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#0a66c2"/><path fill="#fff" d="M6.5 9.5h2.6V18H6.5zM7.8 5.4a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM10.7 9.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18h-2.6v-4c0-1 0-2.2-1.4-2.2s-1.6 1-1.6 2.1V18h-2.6z"/></svg><span class="lg">linkedin.com/nailahafiani</span><span class="sh">LinkedIn</span></a>
       <a class="card" href="mailto:nailahasch@gmail.com"><svg viewBox="0 0 24 24"><path fill="#4285f4" d="M2 6.5V18a1 1 0 001 1h3V10l6 4.5L18 10v9h3a1 1 0 001-1V6.5L12 14z"/><path fill="#ea4335" d="M2 6.5a2 2 0 013.2-1.6L12 10l6.8-5.1A2 2 0 0122 6.5L12 14z"/></svg><span class="lg">nailahasch@gmail.com</span><span class="sh">Email</span></a>
@@ -456,7 +486,7 @@ footer{background:#e9ecfe;border-top:1px solid var(--line);padding:22px 0;font-s
 .gpa{font-size:18px;margin:10px 0}
 .edu span{font-size:12px!important}
 .chips{gap:6px}.chips span{font-size:12px;padding:5px 10px}
-.tools{gap:10px;flex-wrap:nowrap}.tools img{height:26px}.tools img.g{height:21px}
+.tools{gap:10px;flex-wrap:wrap}.tools img{height:26px}.tools img.g{height:21px}.tools .cc{height:26px;padding:0 8px;font-size:12px;border-radius:7px}
 .toc{padding:34px 0 26px}
 .toc ol{gap:10px}
 .toc li{margin-left:calc(var(--i) * 6px)}
@@ -499,7 +529,7 @@ footer{font-size:12px;padding:16px 12px}
 nav .wrap{min-height:56px}
 }
 </style>
-<footer>© 2026 Siti Nailah Afiani Suyuthi · Marketing Communication &amp; Corporate Communications</footer>
+<footer>© 2026 Siti Nailah Afiani Suyuthi · Marketing Communication &amp; Social Media Strategy</footer>
 
 <script>
 {
@@ -516,6 +546,7 @@ for(const f of document.querySelectorAll('.fr.sl')){
   let hold=false;f.addEventListener('pointerenter',()=>hold=true);f.addEventListener('pointerleave',()=>hold=false);
   setInterval(()=>{if(hold||document.hidden)return;t.scrollTo({left:((idx()+1)%n)*t.clientWidth})},3500);
 }
+for(const t of document.querySelectorAll('.vid .th[data-src]')){const im=new Image();im.alt='';im.onload=()=>t.prepend(im);im.src=t.dataset.src}
 const setupMore=()=>{for(const c of document.querySelectorAll('.aw')){const p=c.querySelector('p');let b=c.querySelector('.sm');
   if(c.classList.contains('more'))continue;
   const over=p.scrollHeight>p.clientHeight+2;

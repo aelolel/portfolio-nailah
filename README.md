@@ -1,6 +1,6 @@
 # Portfolio — Siti Nailah Afiani Suyuthi
 
-One-page portfolio website (Marketing Communication & Corporate Communications).
+One-page portfolio website (Marketing Communication & Social Media Strategy).
 
 - `index.html` — the whole site (HTML + CSS + JS in one file, no build step)
 
